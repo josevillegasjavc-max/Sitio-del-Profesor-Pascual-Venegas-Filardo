@@ -1,0 +1,177 @@
+:root {
+    --primary-color: #198754;       /* Verde Esmeralda Principal */
+    --primary-light: #45b074;       /* Verde claro para hovers */
+    --primary-dark: #146c43;        /* Verde oscuro */
+    --bg-white: #dee2df;             /* Fondo general suave */
+
+    --font-heading: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+body {  
+    font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6, .header-title, .nav-link {
+    font-family: var(--font-heading);
+}
+
+/* Utilidades de color */
+.bg-success {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-white {
+    background-color: var(--bg-white) !important;
+}
+
+.text-emerald {
+    color: var(--primary-color) !important;
+}
+
+.bg-success-subtitulo {
+    background-color: rgba(14, 238, 133, 0.2);
+}
+
+/* Header y Logo */
+header {
+    background-color: var(--primary-color);
+    border-radius: 0 0 1rem 1rem;
+    overflow: hidden;
+}
+
+.header-banner {
+    border: 6px solid var(--primary-color);
+    border-bottom: 0;
+    border-radius: 1.5rem 1.5rem 0.8rem 0.8rem;
+}
+
+.header-logo {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+.header-subtitle {
+    font-weight: 700;
+    font-size: 1.55rem;
+    letter-spacing: 1px;
+}
+
+.header-title {
+    font-size: 2.5rem;
+    line-height: 1.1;
+}
+
+/* Enlaces de navegación */
+.navbar-nav .nav-link, footer .footer-link {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    padding: 0.5rem 0.9rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active,
+footer .footer-link:hover,
+footer .footer-link.active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+/* Botón hamburguesa móvil */
+.custom-toggler {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 0.6rem;
+    padding: 0.25rem 0.55rem;
+}
+
+.custom-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+}
+
+/* Buttons*/
+.btn-emerald {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-emerald:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.btn-outline-light:hover {
+    color: rgb(24, 23, 23);
+}
+
+.btn-alter.btn-outline-light:hover {
+    color: var(--primary-color);
+}
+
+.rounded.img-fluid  {
+    border: 4px solid var(--primary-color);
+    box-shadow: 2px 2px 12px rgba(26, 25, 25, 0.884);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rounded.img-fluid:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Feature Section */
+.feature-section {
+    color: var(--text-main);
+}
+
+.feature-card {
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.feature-icon {
+    width: 3rem;
+    height: 3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+/* Ajustes para pantallas pequeñas (móviles) */
+@media (max-width: 576px) {
+    .site-header {
+        border-radius: 0 0 1rem 1rem;
+    }
+
+    .header-banner {
+        margin-bottom: 4px;
+        border-radius: 1rem;
+    }
+
+    .header-logo {
+        width: 62px;
+    }
+
+    .header-subtitle {
+        font-size: 0.75rem;
+    }
+
+    .header-title {
+        font-size: 1.05rem;
+    }
+}
