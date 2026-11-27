@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Sitio web oficial del Liceo Bolivariano Profesor Pascual Venegas Filardo - Barquisimeto, Estado Lara." />
+    <meta name="description" content="Información académica, horarios, infraestructura y requisitos del Liceo Bolivariano Profesor Pascual Venegas Filardo - Barquisimeto, Estado Lara." />
     <meta name="author" content="Liceo Bolivariano Profesor Pascual Venegas Filardo" />
 
     <title>Información - L.B. Profesor Pascual Venegas Filardo</title>
@@ -36,7 +36,7 @@
                 </a>
 
                 <!-- Botón Hamburguesa para móviles -->
-                <button class="navbar-toggler custom-toggler d-lg-none " type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <button class="navbar-toggler custom-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
                     <i class="bi bi-list fs-1"></i>
                 </button>
             </div>
@@ -48,13 +48,13 @@
                 <div class="collapse navbar-collapse" id="menuPrincipal">
                     <ul class="navbar-nav py-2 gap-1 gap-lg-3 w-100">
                         <li class="nav-item">
-                            <a class="nav-link " aria-current="page" href="index.html">Inicio</a>
+                            <a class="nav-link" href="index.html">Inicio</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="about.html">Conócenos</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" href="information.html">Información</a>
+                            <a class="nav-link active" aria-current="page" href="information.html">Información</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="contact.html">Contáctanos</a>
@@ -65,53 +65,207 @@
         </nav>
     </header>
 
-    <main>
-        <!-- About section one-->
-        <section class="py-5 bg-dark">
-                <div class="container px-5 my-5">
-                    <div class="row gx-5 align-items-center">
-                        <div class="col-lg-6"><img class="img-fluid rounded mb-5 mb-lg-0" src="https://dummyimage.com/600x400/343a40/6c757d" alt="..." /></div>
-                        <div class="col-lg-6">
-                            <h2 class="fw-bolder text-white">Our founding</h2>
-                            <p class="lead fw-normal text-white-50 mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto est, ut esse a labore aliquam beatae expedita. Blanditiis impedit numquam libero molestiae et fugit cupiditate, quibusdam expedita, maiores eaque quisquam.</p>
+    <main class="flex-shrink-0">
+        <section class="py-5 bg-dark text-white">
+            <div class="container px-0">
+                <div class="row g- align-items-center">
+                    <div class="col-lg-6 mb-5 mb-lg-0">
+                        <span class="badge bg-success-subtitulo text-success mb-3 px-3 py-2 rounded-pill fw-semibold">
+                            Oferta Educativa • Media General
+                        </span>
+                        <h2 class="display-5 fw-bold mb-3">Información Académica</h2>
+                        <p class="lead text-white-50 mb-4">
+                            En el Liceo Bolivariano Profesor Pascual Venegas Filardo impartimos educación media general completa, abarcando desde 1.º hasta 5.º año. Al culminar satisfactoriamente el plan de estudios, nuestros egresados obtienen el título de Bachiller en Ciencias.
+                        </p>
+                        <p class="lead text-white-50 mb-4">
+                            Para garantizar la atención a todos los jóvenes de la Comunidad La Apostoleña y sectores cercanos, nuestras actividades escolares se organizan en dos turnos académicos: mañana y tarde, con acompañamiento docente permanente en cada área de formación.
+                        </p>
+
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <div class="p-3 rounded-4 bg-success border border-2 border-light border-opacity-25 h-100">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <i class="bi bi-brightness-high-fill fs-5"></i>
+                                        <h3 class="h6 fw-bold mb-0">Turno de la Mañana</h3>
+                                    </div>
+                                    <p class="small text-white-50 mb-0">Jornada matutina de 7:00 a. m. a 12:00 m. para las secciones asignadas.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="p-3 rounded-4 bg-success border border-2 border-light border-opacity-25 h-100">
+                                    <div class="d-flex align-items-center gap-2 mb-2">
+                                        <i class="bi bi-sunset-fill fs-5"></i>
+                                        <h3 class="h6 fw-bold mb-0">Turno de la Tarde</h3>
+                                    </div>
+                                    <p class="small text-white-50 mb-0">Jornada vespertina de 1:00 p. m. a 5:30 p. m.para las secciones asignadas.</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </section>
-            <!-- About section two-->
-            <section class="py-5 bg-white">
-                <div class="container px-5 my-5">
-                    <div class="row gx-5 align-items-center">
-                        <div class="col-lg-6 order-first order-lg-last"><img class="img-fluid rounded mb-5 mb-lg-0" src="https://dummyimage.com/600x400/343a40/6c757d" alt="..." /></div>
-                        <div class="col-lg-6">
-                            <h2 class="fw-bolder">Growth &amp; beyond</h2>
-                            <p class="lead fw-normal text-muted mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto est, ut esse a labore aliquam beatae expedita. Blanditiis impedit numquam libero molestiae et fugit cupiditate, quibusdam expedita, maiores eaque quisquam.</p>
+
+                    <div class="col-lg-6">
+                        <div class="position-relative">
+                            <img class="img-fluid rounded shadow-lg" src="./assets/img2.jfif" alt="Fachada del Liceo Bolivariano Profesor Pascual Venegas Filardo" />
                         </div>
-                    </div>
-                </div>
-            </section>
-        
-        </main>
-    
-        <!-- Footer -->
-        <footer class="text-white py-4 mt-auto bg-dark">
-            <div class="container">
-                <div class="row align-items-center justify-content-between flex-column flex-sm-row gap-2 text-center text-sm-start">
-                    <div class="col-auto">
-                        <div class="small text-white-50">&copy; 2026 Liceo Bolivariano Profesor Pascual Venegas Filardo</div>
-                    </div>
-                    <div class="col-auto d-flex gap-3 justify-content-center flex-wrap">
-                        <a class="footer-link link-light text-decoration-none px-2" href="index.html">Inicio</a>
-                        <a class="footer-link link-light text-decoration-none px-2" href="about.html">Conócenos</a>
-                        <a class="footer-link active link-light text-decoration-none px-2" href="information.html">Información</a>
-                        <a class="footer-link link-light text-decoration-none px-2" href="contact.html">Contáctanos</a>
                     </div>
                 </div>
             </div>
-        </footer>
+        </section>
 
-        <!-- Bootstrap 5.3.3 Bundle JS -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="js/scripts.js"></script>
-    </body>
+        <section class="py-5 bg-white rounded-4">
+            <div class="container my-4">
+                <div class="text-center max-w-75 mx-auto mb-5">
+                    <span class="badge bg-success-subtitulo text-success mb-2 px-3 py-2 rounded-pill fw-semibold">
+                        Datos Institucionales
+                    </span>
+                    <h2 class="fw-bold mb-3">Nuestra Comunidad e Infraestructura</h2>
+                    <p class="lead text-muted">
+                        Contamos con espacios acondicionados para el desarrollo diario de las clases, la orientación estudiantil y la convivencia escolar.
+                    </p>
+                </div>
+
+                <div class="row g-4 mb-5 text-center">
+                    <div class="col-6 col-lg-3">
+                        <div class="feature-card h-100 p-4 rounded-4 bg-success text-white shadow border border-3 border-dark">
+                            <div class="feature-icon bg-dark text-white rounded-3 mx-auto mb-3">
+                                <i class="bi bi-people-fill"></i>
+                            </div>
+                            <div class="display-6 fw-bolder mb-1">604</div>
+                            <div class="fw-semibold">Estudiantes Activos</div>
+                            <p class="small text-muted-40 mb-0 mt-1">Distribuida entre mañana y tarde</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="feature-card h-100 p-4 rounded-4 bg-success text-white shadow border border-3 border-dark">
+                            <div class="feature-icon bg-dark text-white rounded-3 mx-auto mb-3">
+                                <i class="bi bi-door-open-fill"></i>
+                            </div>
+                            <div class="display-6 fw-bolder mb-1">12</div>
+                            <div class="fw-semibold">Aulas de Clase</div>
+                            <p class="small text-muted-40 mb-0 mt-1">Espacios equipados para cada sección</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="feature-card h-100 p-4 rounded-4 bg-success text-white shadow border border-3 border-dark">
+                            <div class="feature-icon bg-dark text-white rounded-3 mx-auto mb-3">
+                                <i class="bi bi-mortarboard-fill"></i>
+                            </div>
+                            <div class="display-6 fw-bolder mb-1">5 Años</div>
+                            <div class="fw-semibold">Plan de Estudio</div>
+                            <p class="small text-muted-40 mb-0 mt-1">Título de Bachiller en Ciencias</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="feature-card h-100 p-4 rounded-4 bg-success text-white shadow border border-3 border-dark">
+                            <div class="feature-icon bg-dark text-white rounded-3 mx-auto mb-3">
+                                <i class="bi bi-clock-fill"></i>
+                            </div>
+                            <div class="display-6 fw-bolder mb-1">2</div>
+                            <div class="fw-semibold">Turnos Escolares</div>
+                            <p class="small text-muted-40 mb-0 mt-1">Atención en mañana y tarde</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-6">
+                        <div class="p-4 p-md-5 rounded-4 bg-light border border-2 border-dark h-100">
+                            <h3 class="h4 fw-bold mb-3"><i class="bi bi-building text-success me-2"></i>Ambientes del Plantel</h3>
+                            <p class="text-muted mb-4">
+                                Además de sus 12 salones de clase, la sede del liceo dispone de áreas destinadas a la gestión académica, atención a representantes y recreación:
+                            </p>
+                            <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                                    <span><strong>Dirección y Administración:</strong> Atención directa a padres, representantes y trámites de constancias o certificados.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                                    <span><strong>Coordinación Pedagógica y Evaluación:</strong> Seguimiento académico, control de notas y orientación estudiantil por año.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                                    <span><strong>Patio Central y Área Deportiva:</strong> Espacio abierto para Educación Física, actos cívicos y encuentros culturales.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                                    <span><strong>Comedor Escolar:</strong> Área de apoyo alimentario para los estudiantes durante su jornada académica.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="p-4 p-md-5 rounded-4 bg-light border border-2 border-dark h-100">
+                            <h3 class="h4 fw-bold mb-3"><i class="bi bi-file-earmark-text text-success me-2"></i>Recaudos de Inscripción</h3>
+                            <p class="text-muted mb-4">
+                                Para formalizar la inscripción o prosecución escolar, el representante debe consignar en carpeta marrón tamaño oficio:
+                            </p>
+                            <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-dot fs-4 text-success lh-1"></i>
+                                    <span>Copia legible de la <strong>partida de nacimiento</strong> y <strong>cédula de identidad</strong> del estudiante.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-dot fs-4 text-success lh-1"></i>
+                                    <span>Copia de la <strong>cédula de identidad del representante legal</strong> y número de teléfono actualizado.</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-dot fs-4 text-success lh-1"></i>
+                                    <span><strong>Boletín de calificaciones</strong> o certificado de promoción de 6.º grado (para nuevo ingreso a 1.º año).</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-dot fs-4 text-success lh-1"></i>
+                                    <span><strong>Notas certificadas</strong> y constancia de retiro (en caso de traslado desde otra institución).</span>
+                                </li>
+                                <li class="d-flex align-items-start gap-2">
+                                    <i class="bi bi-dot fs-4 text-success lh-1"></i>
+                                    <span>Dos (2) fotografías tipo carnet recientes del estudiante.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner de Contacto -->
+        <section class="py-5">
+            <div class="container">
+                <aside class="bg-success rounded-4 p-4 p-md-5 text-white shadow">
+                    <div class="d-flex align-items-center justify-content-between flex-column flex-lg-row text-center text-lg-start gap-4">
+                        <div>
+                            <h3 class="fs-3 fw-bold mb-1">¿Deseas visitar el plantel o realizar una consulta?</h3>
+                            <p class="text-white-50 mb-0">Revisa nuestra ubicación exacta en la Comunidad La Apostoleña y nuestros medios de contacto.</p>
+                        </div>
+                        <div class="flex-shrink-0">
+                            <a href="contact.html" class="btn btn-outline-light btn-lg border-2 fw-semibold px-4">Ir a Contáctanos</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-white py-4 mt-auto bg-dark">
+        <div class="container">
+            <div class="row align-items-center justify-content-between flex-column flex-sm-row gap-2 text-center text-sm-start">
+                <div class="col-auto">
+                    <div class="small text-white-50">&copy; 2026 Liceo Bolivariano Profesor Pascual Venegas Filardo</div>
+                </div>
+                <div class="col-auto d-flex gap-3 justify-content-center flex-wrap">
+                    <a class="footer-link link-light text-decoration-none px-2" href="index.html">Inicio</a>
+                    <a class="footer-link link-light text-decoration-none px-2" href="about.html">Conócenos</a>
+                    <a class="footer-link active link-light text-decoration-none px-2" href="information.html">Información</a>
+                    <a class="footer-link link-light text-decoration-none px-2" href="contact.html">Contáctanos</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
 </html>
