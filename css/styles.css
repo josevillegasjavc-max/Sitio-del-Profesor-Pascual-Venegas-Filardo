@@ -1,8 +1,7 @@
 :root {
     --primary-color: #198754;       /* Verde Esmeralda Principal */
-    --primary-light: #45b074;       /* Verde claro para hovers */
     --primary-dark: #146c43;        /* Verde oscuro */
-    --bg-white: #dee2df;             /* Fondo general suave */
+    --bg-white: #dee2df;             /* Fondo general */
 
     --font-heading: 'Plus Jakarta Sans', sans-serif;
     --font-body: 'Inter', sans-serif;
@@ -64,7 +63,7 @@ header {
 }
 
 /* Enlaces de navegación */
-.navbar-nav .nav-link, footer .footer-link {
+.navbar-nav .nav-link {
     color: rgba(255, 255, 255, 0.9);
     font-weight: 600;
     letter-spacing: 0.4px;
@@ -73,12 +72,34 @@ header {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.navbar-nav .nav-link:hover,
-.navbar-nav .nav-link.active,
-footer .footer-link:hover,
-footer .footer-link.active {
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+/* Footer */
+footer .footer-link {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+footer .footer-link:hover {
     color: #ffffff;
     background-color: rgba(255, 255, 255, 0.16);
+}
+
+.social-icon {
+    display: inline-block;
+    color: var(--primary-color);
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-2px);
 }
 
 /* Botón hamburguesa móvil */
@@ -149,7 +170,31 @@ footer .footer-link.active {
     font-size: 1.4rem;
 }
 
-/* Ajustes para pantallas pequeñas (móviles) */
+/* Botón Flotante de WS*/
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 12px;
+    width: 55px;
+    height: 55px;
+    background-color: #25d366;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+    font-size: 30px;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+}
+
 @media (max-width: 576px) {
     .site-header {
         border-radius: 0 0 1rem 1rem;
@@ -170,5 +215,13 @@ footer .footer-link.active {
 
     .header-title {
         font-size: 1.05rem;
+    }
+
+    .whatsapp-float {
+        bottom: 18px;
+        right: 18px;
+        width: 54px;
+        height: 54px;
+        font-size: 26px;
     }
 }
